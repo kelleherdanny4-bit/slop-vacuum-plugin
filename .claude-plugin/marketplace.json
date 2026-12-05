@@ -1,0 +1,16 @@
+{
+  "name": "slop-vacuum",
+  "owner": {
+    "name": "Danny Kelleher"
+  },
+  "metadata": {
+    "description": "Slop Vacuum: keep your voice, lose the slop."
+  },
+  "plugins": [
+    {
+      "name": "slop-vacuum",
+      "source": "./plugin",
+      "description": "Sucks the AI slop out of writing while keeping the writer's own voice."
+    }
+  ]
+}
