@@ -1,6 +1,6 @@
 {
   "name": "slop-vacuum",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Sucks the AI slop out of writing while keeping the writer's own voice. Learns your voice first, then flags and fixes the habits that make writing sound machine-made.",
   "author": { "name": "Danny Kelleher" }
 }

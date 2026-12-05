@@ -28,7 +28,7 @@ No trope is wrong everywhere. Before flagging anything, name the form and the re
 - **Reference, how-to, docs:** lists, headings, bold and parallel structure help the reader.
 - **Speech, toast, song:** repetition, threes and a big closing line are how spoken words land.
 - **Fiction and poetry:** imagery, fragments and odd rhythm are the craft; flag only stock images.
-- **Personal messages:** the relationship sets the voice; default to flag only. Protect the writer's voice, not formulas: a move used twice (two two-beat reveals, two stacked fragments), or a line that could be sent to anyone, still gets flagged, with a firm verdict and a replacement the writer can take.
+- **Personal messages:** the relationship sets the voice; when the message is mostly the writer's own, suggest rather than rewrite. One thick with tells gets cleaned like anything else. Protect the writer's voice, not formulas: a move used twice (two two-beat reveals, two stacked fragments), or a line that could be sent to anyone, still gets flagged, with a firm verdict and a replacement the writer can take.
 - **Essays and posts:** the full rulebook applies.
 When a move suits the form, leave it and fix only empty versions of it (claims without proof, threes without content).
 
@@ -127,6 +127,7 @@ Fixing tells mechanically makes new ones:
 The fix for a tell is never a substitution rule. Go back to what the writer means and say it like them.
 
 ## Changelog
+- 2026-12-05: One "how much editing" setting (just flag it, clean it up, rewrite it for me) replaces suction and polish. "Clean it up" works as hard as the draft needs: thick with tells means every fix applied, personal messages included (Danny: showing friends, it barely edited blatant slop; "this should not be an embarrassing tool").
 - 2026-12-04: Personal messages protect voice, not formulas (Danny, after a birthday message full of "You're not just X. You're Y." got only a timid flag). A move used twice, or a line that could go to anyone, is flagged with a firm verdict and a ready replacement. Plain typos are always fixed and listed.
 - 2026-11-28: Added "Every rule bends to the form" above the roots (Danny: all the rules should weigh the type of writing).
 - 2026-11-28: R4-self-promotion now weighs form (Danny): cover letters and applications are allowed to sell; cutting that is bad advice.
