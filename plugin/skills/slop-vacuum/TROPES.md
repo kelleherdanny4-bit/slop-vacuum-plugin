@@ -127,6 +127,7 @@ Fixing tells mechanically makes new ones:
 The fix for a tell is never a substitution rule. Go back to what the writer means and say it like them.
 
 ## Changelog
+- 2026-12-06: Under Clean it up, a formula in a personal message (the same move twice, a line that could go to anyone) is applied, not just suggested (Danny, after the live birthday test left it pink).
 - 2026-12-05: One "how much editing" setting (just flag it, clean it up, rewrite it for me) replaces suction and polish. "Clean it up" works as hard as the draft needs: thick with tells means every fix applied, personal messages included (Danny: showing friends, it barely edited blatant slop; "this should not be an embarrassing tool").
 - 2026-12-04: Personal messages protect voice, not formulas (Danny, after a birthday message full of "You're not just X. You're Y." got only a timid flag). A move used twice, or a line that could go to anyone, is flagged with a firm verdict and a ready replacement. Plain typos are always fixed and listed.
 - 2026-11-28: Added "Every rule bends to the form" above the roots (Danny: all the rules should weigh the type of writing).
