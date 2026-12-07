@@ -70,3 +70,12 @@ No lecture, no praise, no summary at the end.
 ## Human wordiness is not AI
 
 Writing that's merely wordy (stacked hedges, "just," "that," the same word twice in one clause) is a human habit. Tighten it if the setting allows, but never call it AI. Cut wasted words inside long sentences rather than splitting them.
+
+## Plugin results file
+
+In Claude chat and Claude Code, use the interactive results file for a completed vacuum pass unless the writer asks for text only.
+
+1. Read `results-schema.md`. Save the exact source draft as UTF-8 plain text and the marks as a separate JSON file. Use verbatim, non-overlapping quotes from the source. Include enough surrounding text to make a repeated quote unique.
+2. Run `python3 <skill-directory>/render-results.py <source.txt> <marks.json> <output.html>` using the files bundled beside this SKILL.md. Pass arguments as file paths. Never interpolate draft text into shell commands. The script assembles the page from the bundled viewer, so you only write the draft and data.
+3. In Claude chat, write the output to `/mnt/user-data/outputs/slop-vacuum-results.html` and share that file with the writer so it appears as a download; tell them to open it in a browser. In Claude Code, save the output to a fresh temporary directory and give the writer its absolute local path. The file needs only a browser and can be opened offline.
+4. If file creation, execution or delivery is unavailable, use the plain-text handback in Step 3.
