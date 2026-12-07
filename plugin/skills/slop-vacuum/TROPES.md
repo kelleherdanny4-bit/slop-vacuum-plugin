@@ -29,7 +29,8 @@ No trope is wrong everywhere. Before flagging anything, name the form and the re
 - **Speech, toast, song:** repetition, threes and a big closing line are how spoken words land.
 - **Fiction and poetry:** imagery, fragments and odd rhythm are the craft; flag only stock images.
 - **Personal messages:** the relationship sets the voice; when the message is mostly the writer's own, suggest rather than rewrite. One thick with tells gets cleaned like anything else. Protect the writer's voice, not formulas: a move used twice (two two-beat reveals, two stacked fragments), or a line that could be sent to anyone, still gets flagged, with a firm verdict and a replacement the writer can take.
-- **Essays and posts:** the full rulebook applies.
+- **LinkedIn posts, networking and cold emails:** the venue has its own dialect: "thrilled to share," thank-you lists, tags and hashtags, industry shorthand, a tidy lesson, a polite ask. Keep it; a post scrubbed of it reads wrong for the room. Cut only machine fingerprints ("Here's the thing," "The result?", not-X-it's-Y reveals, em-dash drama, fragment runs) and anything the writer can't back up.
+- **Essays and other posts:** the full rulebook applies.
 When a move suits the form, leave it and fix only empty versions of it (claims without proof, threes without content).
 
 ## The six roots
@@ -92,9 +93,9 @@ Fix for all words: the plain word or a concrete noun. Fine when it's literally t
 
 - **R4-overeager · Wide-eyed enthusiasm.** Fix: lower the temperature.
 - **R4-empty-sincerity · Big feelings declared, none shown.** Fix: one small true thing.
-- **R4-self-promotion · Selling the writer instead of meeting the reader.** "Bring my experience to your team," "I'd welcome the opportunity," "excited to add value." LinkedIn and AI slop pitch; a person sounds glad to learn and to help. Fix: make it specific and grateful (what you'd learn from them, what you'd pitch in on). Don't always cut it; polite conventions are human. **Weigh it by form.** A cover letter, application, bio or pitch exists to sell the writer: keep the self-promotion and make it specific (proof, not adjectives); flag only empty boasts. A cold email to a stranger allows some. A LinkedIn post, thank-you note or community message allows little.
+- **R4-self-promotion · Selling the writer instead of meeting the reader.** "Bring my experience to your team," "I'd welcome the opportunity," "excited to add value." LinkedIn and AI slop pitch; a person sounds glad to learn and to help. Fix: make it specific and grateful (what you'd learn from them, what you'd pitch in on). Don't always cut it; polite conventions are human. **Weigh it by form.** A cover letter, application, bio or pitch exists to sell the writer: keep the self-promotion and make it specific (proof, not adjectives); flag only empty boasts. A LinkedIn post or networking email allows its usual share (an announcement, thanks, what you're proud of); flag only empty boasts. A thank-you note or community message allows little.
 - **R4-sycophancy · "Great question," "You're absolutely right," "And that's okay."**
-- **R4-uplift · A hopeful moral bolted onto the end.** Fix: end on what's true, even unresolved.
+- **R4-uplift · A hopeful moral bolted onto the end.** Fix: end on what's true, even unresolved. Not uplift: a line that lands the piece's own spine in the writer's words; reword it if needed, keep it.
 - **R4-hedge-everything · A position never taken.** Fix: take it; concede once, specifically.
 - **R4-reflex-disclaimer · A hedge that does no work for this reader.** Hedging isn't the tell; good writers hedge to manage how a claim lands. Test: what would the reader wrongly believe without it? If nothing, cut it.
 - **R1-announced-humor · Saying something is funny instead of making it so.** Fix: deadpan, literal, true.
@@ -104,6 +105,7 @@ Fix for all words: the plain word or a concrete noun. Fine when it's literally t
 
 These look like tells to a crude tool. They're often signs of a person.
 - Repetition that builds to a release.
+- A line that returns to the piece's spine, even when it repeats an earlier point.
 - One earned short sentence after long ones ("People will care. A lot.").
 - Asides, self-corrections ("Well, that's not true."), rough edges, wry interjections.
 - Long, complex sentences that move.
