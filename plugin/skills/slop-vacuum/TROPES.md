@@ -77,7 +77,7 @@ Roots tangle. When you fix one and the sentence still feels off, look for the se
 - **R4-intensifier · Truly, genuinely, deeply, incredibly,** especially two in a row.
 - **R6-safer-synonym · The slightly more formal word** ("distinct" for "specific").
 - **R6-stock-names · Elara, Kael, Lyra, Willow Creek.** Fix: names with a history.
-- **R1-em-dash · Formulaic em dashes.** In your own drafting, use them rarely. In the writer's text, their dashes are theirs; flag only a drenched page.
+- **R1-em-dash · Formulaic em dashes.** Judge each dash by its job, not the count. Does it do something a comma, colon, parentheses or a period couldn't? The tell is the **mic-drop dash**: a dash that holds back the last few words of a sentence so they land as a reveal or a zinger ("We didn't just ship a product — we shipped a promise." "It changed everything — and it was only the beginning."). That's rhythm on autopilot (R5). Fix the move, not the punctuation: say it in one plain sentence, or cut the zinger. Swapping the dash for a colon keeps the tell. Dashes that do real work stay: an aside, an interruption, a list set off, a turn the writer means. With "keep my dashes" on, suggest mic-drop fixes; don't apply them. In your own drafting, use dashes rarely.
 
 Fix for all words: the plain word or a concrete noun. Fine when it's literally the right word.
 
